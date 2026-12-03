@@ -1,0 +1,2 @@
+tool_id,tool_name,provider,plan_or_edition,account_type,approved_uses,data_classes_allowed,agent_or_tool_permissions,human_approval_required_for,business_owner,approved_by,approval_date,next_review_date,status,notes
+T-01,(example) Chat assistant,(provider),Enterprise,Organization-managed (SSO),"Drafting, summarizing internal documents",Public; Internal,None,n/a,(name),(name),,,Approved,Replace this example row
